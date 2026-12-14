@@ -185,7 +185,7 @@ Gemini integration is optional. The deterministic local baseline does not requir
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/are-the-campaigns-working.git
+git clone https://github.com/Satish3585/are-the-campaigns-working
 cd are-the-campaigns-working
 ```
 
